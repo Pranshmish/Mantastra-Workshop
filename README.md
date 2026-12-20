@@ -22,7 +22,14 @@ npx serve .
 
 ## How to Contribute
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) and follow the step-by-step bootcamp walkthrough in [BOOTCAMP_MASTERCLASS.md](BOOTCAMP_MASTERCLASS.md).
+Read [CONTRIBUTING.md](CONTRIBUTING.md) and follow the workshop documentation below.
+
+## Workshop Documentation
+
+- **Complete Workshop Handbook:** [MMMUT_RESO_Workshop_Guide.md](MMMUT_RESO_Workshop_Guide.md) — Git & GitHub -> AI Coding Assistants -> Prompt Engineering -> Vercel Deployment
+- **Bootcamp Masterclass Guide:** [BOOTCAMP_MASTERCLASS.md](BOOTCAMP_MASTERCLASS.md) — Live session timeline and walkthrough
+- **Full Issue Creation & Solved Tutorial:** [FULL_SOLVED_TUTORIAL.md](FULL_SOLVED_TUTORIAL.md) — Creating issues, solving Issues #1–#6 with verified diffs, PRs, merging, and Vercel deployment
+- **Seed Issues Backup:** [ISSUES_SEED.md](ISSUES_SEED.md)
 
 ## Live Demo
 
