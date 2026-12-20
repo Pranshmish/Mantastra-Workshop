@@ -8,7 +8,7 @@ Thank you for participating in the **MMMUT RESO Bug Hunt**!
 2. **Fork** this repository and clone your fork locally.
 3. **Link `upstream`:**
    ```bash
-   git remote add upstream https://github.com/<owner>/mmmut-reso-bug-hunt.git
+   git remote add upstream https://github.com/Pranshmish/Mantastra-Workshop.git
    ```
 4. **Sync `main` and create a feature/fix branch:**
    ```bash

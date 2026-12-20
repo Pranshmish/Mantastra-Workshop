@@ -2,7 +2,7 @@
 
 A screen-share-ready, step-by-step tutorial for solving real bugs, raising GitHub Issues, using AI coding assistants with structured prompts, shipping Pull Requests, and deploying on Vercel.
 
-**Repository:** `mmmut-reso-bug-hunt`
+**Repository:** `https://github.com/Pranshmish/Mantastra-Workshop`
 **Format:** 60–90 Minute Live Hands-On Bootcamp
 **Prerequisites:** Git, VS Code (or Cursor), modern browser, GitHub account, Vercel account (optional for final deploy).
 
@@ -27,16 +27,16 @@ A screen-share-ready, step-by-step tutorial for solving real bugs, raising GitHu
 ## Part 0: One-Time Setup (Do This First)
 
 ### 1. Fork the Workshop Repository
-1. Open the organizer's `mmmut-reso-bug-hunt` repository on GitHub.
+1. Open the organizer's `Pranshmish/Mantastra-Workshop` repository on GitHub.
 2. Click **Fork** (top right) -> **Create fork**.
 
 ### 2. Clone Your Fork & Link `upstream`
 Replace `<your-username>` and `<org-or-owner>` with actual GitHub handles:
 
 ```bash
-git clone https://github.com/<your-username>/mmmut-reso-bug-hunt.git
-cd mmmut-reso-bug-hunt
-git remote add upstream https://github.com/<org-or-owner>/mmmut-reso-bug-hunt.git
+git clone https://github.com/<your-username>/Mantastra-Workshop.git
+cd Mantastra-Workshop
+git remote add upstream https://github.com/Pranshmish/Mantastra-Workshop.git
 git remote -v
 ```
 
@@ -389,7 +389,7 @@ If Git reports a conflict:
 
 ### Step 1: Connect GitHub to Vercel
 1. Log in to [vercel.com](https://vercel.com) with GitHub.
-2. Click **Add New -> Project** and import your `mmmut-reso-bug-hunt` fork.
+2. Click **Add New -> Project** and import your `Mantastra-Workshop` fork.
 3. Settings (auto-detected):
    - **Framework Preset:** `Other`
    - **Root Directory:** `./`
@@ -447,7 +447,7 @@ To publish this repo to GitHub and auto-create Issues #1–#6 with labels:
    ```
 2. From inside `mmmut-reso-bug-hunt/`, run:
    ```powershell
-   .\scripts\setup-github.ps1 -RepoName "mmmut-reso-bug-hunt" -Visibility "public"
+   .\scripts\setup-github.ps1 -Repo "Pranshmish/Mantastra-Workshop"
    ```
 3. Recommended GitHub Repo Settings after creation:
    - **Settings -> Branches -> Add branch protection rule** for `main`: enable *Require a pull request before merging*.

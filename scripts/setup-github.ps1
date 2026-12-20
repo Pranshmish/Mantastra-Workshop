@@ -1,7 +1,5 @@
 param(
-  [string]$RepoName = "mmmut-reso-bug-hunt",
-  [ValidateSet("public", "private")]
-  [string]$Visibility = "public"
+  [string]$Repo = "Pranshmish/Mantastra-Workshop"
 )
 
 $ErrorActionPreference = "Stop"
@@ -17,8 +15,7 @@ if ($LASTEXITCODE -ne 0) {
   exit 1
 }
 
-Write-Host "Creating GitHub repo '$RepoName' ($Visibility) and pushing main..."
-gh repo create $RepoName "--$Visibility" --source=. --remote=origin --push
+Write-Host "Creating labels and issues on $Repo..."
 
 $labels = @(
   @{ name = "good first issue"; color = "7057ff"; desc = "Great starter issue for students" },
@@ -33,7 +30,7 @@ $labels = @(
 )
 
 foreach ($lbl in $labels) {
-  gh label create $lbl.name --color $lbl.color --description $lbl.desc --force | Out-Null
+  gh label create $lbl.name --repo $Repo --color $lbl.color --description $lbl.desc --force | Out-Null
 }
 
 $issues = @(
@@ -132,8 +129,8 @@ In ``#register-form``:
 
 foreach ($issue in $issues) {
   Write-Host "Creating issue: $($issue.title)"
-  gh issue create --title $issue.title --label $issue.labels --body $issue.body | Out-Null
+  gh issue create --repo $Repo --title $issue.title --label $issue.labels --body $issue.body | Out-Null
 }
 
-Write-Host "Done! Repo and 6 issues created."
-gh repo view --web
+Write-Host "Done! 6 issues created on $Repo."
+gh repo view $Repo --web
