@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MMMUT RESO Campus Hub</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="#top" class="brand">
+        <span class="brand-badge">RESO</span>
+        <span>Campus Hub</span>
+      </a>
+
+      <ul class="nav-links">
+        <li><a href="#events">Events</a></li>
+        <li><a href="#tasks">Task Tracker</a></li>
+        <li><a href="#register">Register</a></li>
+        <li><a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub Repo</a></li>
+      </ul>
+
+      <button id="theme-toggle" class="btn btn-secondary" type="button" aria-label="Toggle color theme">
+        Light Mode
+      </button>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero container">
+      <p class="eyebrow">Hands-On Developer Workshop</p>
+      <h1>MMMUT RESO Bootcmapp</h1>
+      <p class="hero-subtitle">
+        Learn Git &amp; GitHub workflows, AI-powered coding assistants, structured prompt engineering, and live deployment on Vercel by fixing real bugs and shipping Pull Requests.
+      </p>
+      <div class="hero-actions">
+        <a href="#events" class="btn btn-primary">Explore Tracks</a>
+        <a href="#register" class="btn btn-secondary">Register Now</a>
+      </div>
+    </section>
+
+    <section id="events" class="section container">
+      <div class="section-header">
+        <div>
+          <h2>Workshop Tracks</h2>
+          <p class="muted">Filter sessions by topic or search by keyword.</p>
+        </div>
+        <div class="filter-bar">
+          <input
+            id="event-search"
+            type="search"
+            placeholder="Search tracks (e.g. git, vercel)..."
+            aria-label="Search workshop tracks"
+          />
+          <div class="pill-group" role="group" aria-label="Filter by category">
+            <button class="pill active" data-category="All" type="button">All</button>
+            <button class="pill" data-category="Git" type="button">Git</button>
+            <button class="pill" data-category="AI" type="button">AI</button>
+            <button class="pill" data-category="Cloud" type="button">Cloud</button>
+          </div>
+        </div>
+      </div>
+
+      <div id="events-grid" class="card-grid"></div>
+      <p id="events-empty" class="empty-state hidden">
+        No matching workshop tracks found. Try clearing your search.
+      </p>
+    </section>
+
+    <section id="tasks" class="section container">
+      <div class="section-header">
+        <div>
+          <h2>Bootcamp Task Tracker</h2>
+          <p class="muted">Track your progress through the workshop bugs and Pull Requests.</p>
+        </div>
+        <span id="task-stats" class="muted">0 / 0 completed</span>
+      </div>
+
+      <form id="task-form" class="task-form">
+        <input
+          id="task-input"
+          type="text"
+          placeholder="Add a workshop task (e.g. Fix Issue #2 navbar overflow)..."
+          aria-label="New task description"
+        />
+        <button class="btn btn-primary" type="submit">Add Task</button>
+      </form>
+
+      <ul id="task-list" class="task-list"></ul>
+    </section>
+
+    <section id="register" class="section container">
+      <div class="register-card">
+        <h2>Quick Registration</h2>
+        <p class="muted">Reserve your seat for the live bug-hunt session.</p>
+
+        <form id="register-form" novalidate>
+          <div class="form-row">
+            <div class="form-field">
+              <label>Full Name</label>
+              <input id="reg-name" name="name" type="text" placeholder="Aarav Sharma" />
+            </div>
+            <div class="form-field">
+              <label>College Email</label>
+              <input id="reg-email" name="email" type="email" placeholder="aarav@mmmut.ac.in" />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-field">
+              <label>Branch &amp; Year</label>
+              <select id="reg-branch" name="branch">
+                <option value="">Select branch</option>
+                <option value="CSE">CSE</option>
+                <option value="IT">IT</option>
+                <option value="ECE">ECE</option>
+                <option value="EE">EE</option>
+                <option value="ME">ME</option>
+                <option value="CE">CE</option>
+                <option value="Other">Other</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label>Preferred Track</label>
+              <select id="reg-track" name="track">
+                <option value="Full Bootcamp">Full Bootcamp</option>
+                <option value="Git & GitHub">Git &amp; GitHub</option>
+                <option value="AI & Prompting">AI &amp; Prompting</option>
+                <option value="Vercel Deployment">Vercel Deployment</option>
+              </select>
+            </div>
+          </div>
+
+          <button class="btn btn-primary" type="submit">Submit Registration</button>
+          <div id="register-feedback" class="feedback"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footer-year"></span> MMMUT RESO. Built for hands-on learning.</p>
+      <p class="muted">Spot a bug? Open an Issue and send a Pull Request.</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
