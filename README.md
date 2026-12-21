@@ -4,7 +4,7 @@ A hands-on web app used in the **MMMUT RESO Workshop** to practice:
 1. **Git & GitHub** — Forking, raising Issues, branching, fixing bugs, and opening Pull Requests
 2. **AI-Powered Coding Assistants** — Using copilots and IDE chat safely with Git
 3. **Prompt Engineering** — Applying the RCTCE structured framework for accurate fixes
-4. **Deployment Using Vercl** — Connecting GitHub, Preview URLs, and `vercel.json` configuration
+4. **Deployment Using Vercel** — Connecting GitHub, Preview URLs, and `vercel.json` configuration
 
 ## Tech Stack
 
