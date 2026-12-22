@@ -54,13 +54,14 @@ Open Issue (#N)
 4. Pick labels (`bug`, `good first issue`, `css`, `javascript`, `enhancement`, `accessibility`, `deployment`, `vercel`, or `documentation`).
 5. Click **Create**. To fix an existing issue, comment to claim it before creating a branch.
 
-### B. How Organizers Seed Labels & All 6 Workshop Issues
+### B. How Organizers Seed Labels & Workshop Issues
 1. **Labels created on the repo:** `good first issue` (`#7057ff`), `bug` (`#d73a4a`), `documentation` (`#0075ca`), `css` (`#e99695`), `javascript` (`#f9d0c4`), `enhancement` (`#a2eeef`), `accessibility` (`#0e8a16`), `deployment` (`#5319e7`), `vercel` (`#000000`).
-2. **Automated (recommended):** Install GitHub CLI (`gh`), run `gh auth login`, and execute:
-   ```powershell
-   .\scripts\setup-github.ps1 -Repo "Pranshmish/Mantastra-Workshop"
+2. **Creating issues via GitHub CLI (`gh`):**
+   ```bash
+   gh auth login
+   gh issue create --repo <owner>/<repo> --title "<title>" --label "bug,javascript" --body "<description>"
    ```
-3. **Manual backup:** Copy titles, labels, and bodies directly from [ISSUES_SEED.md](ISSUES_SEED.md).
+3. **Or via the GitHub UI:** Use the **Issues -> New Issue -> Bug Report** template (`.github/ISSUE_TEMPLATE/bug_report.yml`) to add each issue directly.
 4. **Branch protection (recommended before the session):** Go to **Settings -> Branches -> Add rule** for `main` and enable *Require a pull request before merging*.
 
 ---
