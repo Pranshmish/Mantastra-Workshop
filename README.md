@@ -26,6 +26,7 @@ Read [CONTRIBUTING.md](CONTRIBUTING.md) and follow the workshop documentation be
 
 ## Workshop Documentation
 
+- **Start Here — Student Workflow:** [STUDENT_FLOW.md](STUDENT_FLOW.md) — Step-by-step guide from Fork & Issue to PR, Review & Vercel Deployment
 - **Workshop Slides (PDF):** [The_AI_Developer_Pipeline.pdf](The_AI_Developer_Pipeline.pdf) — Presentation deck for the session
 - **Complete Workshop Handbook:** [MMMUT_RESO_Workshop_Guide.md](MMMUT_RESO_Workshop_Guide.md) — Git & GitHub -> AI Coding Assistants -> Prompt Engineering -> Vercel Deployment
 - **Full Issue Creation & Solved Tutorial:** [FULL_SOLVED_TUTORIAL.md](FULL_SOLVED_TUTORIAL.md) — Creating issues, solving Issues #1–#6 with verified diffs, PRs, merging, and Vercel deployment
