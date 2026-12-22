@@ -71,7 +71,7 @@ Before touching code, know what is inside the repository:
 | `.github/ISSUE_TEMPLATE/bug_report.yml` | Structured template used when raising new bug reports |
 | `.github/PULL_REQUEST_TEMPLATE.md` | Auto-filled checklist when opening a Pull Request |
 | `CONTRIBUTING.md` | Quick rules and branch/PR workflow |
-| `The_AI_Developer_Pipeline.pdf` | 16-slide workshop presentation deck |
+| `The_AI_Developer_Pipeline.pdf` | 18-slide workshop presentation deck |
 | `MMMUT_RESO_Workshop_Guide.md` | Full concept handbook (Git, AI Tools, Prompting, Vercel) |
 | `FULL_SOLVED_TUTORIAL.md` | Issue-creation guide + verified solutions & diffs |
 
