@@ -412,3 +412,40 @@ select:focus {
   flex-wrap: wrap;
   font-size: 0.9rem;
 }
+
+
+@media (max-width: 768px) {
+  .navbar {
+    flex-wrap: wrap;
+    gap: 10px;
+    padding: 10px 0;
+  }
+
+  .brand {
+    font-size: 0.9rem;
+  }
+
+  .brand-badge {
+    padding: 3px 8px;
+    font-size: 0.7rem;
+  }
+
+  #theme-toggle {
+    padding: 6px 10px;
+    font-size: 0.8rem;
+  }
+
+  .nav-links {
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px 14px;
+    white-space: normal;
+    padding: 0;
+    margin: 0;
+  }
+
+  .nav-links a {
+    font-size: 0.82rem;
+  }
+}
